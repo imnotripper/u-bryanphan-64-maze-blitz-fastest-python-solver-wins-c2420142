@@ -44,7 +44,6 @@ MAKEFUN_INPUT_DIR=./sample-in MAKEFUN_OUTPUT_DIR=./sample-out python3 main.py
 
 Note: the stress batches hold up to 921,600 cells — 3.7× the hidden-test max of 250,000 cells per test — and still fit the 0.75 s cap.
 
-![benchmark](docs/benchmark.png)
 
 Full numbers: `docs/benchmark-results.json`.
 
