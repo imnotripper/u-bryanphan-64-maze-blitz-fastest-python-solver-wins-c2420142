@@ -1,0 +1,61 @@
+{
+  "examples": {
+    "ex1-brief": {
+      "seconds": 0.0316,
+      "pass": true
+    },
+    "ex2-edges": {
+      "seconds": 0.0296,
+      "pass": true
+    },
+    "p1-practice": {
+      "seconds": 0.1214,
+      "pass": true
+    }
+  },
+  "synthetic": {
+    "stress-64x120": {
+      "mazes": 64,
+      "cells": 921600,
+      "seconds": 0.3261,
+      "cap_seconds": 0.75,
+      "pass": true,
+      "cap_met": true
+    },
+    "stress-open": {
+      "mazes": 19,
+      "cells": 273600,
+      "seconds": 0.1372,
+      "cap_seconds": 0.75,
+      "pass": true,
+      "cap_met": true
+    },
+    "stress-serpentine": {
+      "mazes": 8,
+      "cells": 113288,
+      "seconds": 0.1144,
+      "cap_seconds": 0.75,
+      "pass": true,
+      "cap_met": true
+    },
+    "stress-pocket": {
+      "mazes": 26,
+      "cells": 374400,
+      "seconds": 0.35,
+      "cap_seconds": 0.75,
+      "pass": true,
+      "cap_met": true
+    },
+    "stress-single": {
+      "mazes": 1,
+      "cells": 14161,
+      "seconds": 0.0407,
+      "cap_seconds": 0.75,
+      "pass": true,
+      "cap_met": true
+    }
+  },
+  "determinism": {
+    "practice_twice_identical": true
+  }
+}
